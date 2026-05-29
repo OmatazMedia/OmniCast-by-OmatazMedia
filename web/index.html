@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OmniCast — Screen Mirror by Omataz Media</title>
+    <!-- Fonts loaded locally via CSS fallback; works offline -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Welcome / waiting screen -->
+    <div id="welcome-screen" class="welcome-container">
+        <div class="welcome-card">
+            <div class="logo-area">
+                <div class="logo-icon">📺</div>
+                <h1>OmniCast Screen Mirror</h1>
+                <p class="brand-sub">by <a href="https://www.omatazmedia.com.ng" target="_blank" rel="noopener">Omataz Media</a></p>
+            </div>
+            <p class="subtitle">Ready to receive screen transmission from your laptop.</p>
+
+            <div class="status-box">
+                <span class="status-dot pulsing"></span>
+                <span id="status-text">Waiting for connection...</span>
+            </div>
+
+            <div class="instructions">
+                <h3>Quick Guide:</h3>
+                <ul>
+                    <li>Keep this tab open on your TV / Android Box browser.</li>
+                    <li>Open the <strong>OmniCast</strong> app on your Windows laptop.</li>
+                    <li>Click <strong>Start Casting</strong> on your laptop.</li>
+                    <li>This screen will automatically start mirroring!</li>
+                </ul>
+            </div>
+
+            <div class="coffee-bar">
+                ☕ Enjoying OmniCast? &nbsp;
+                <a href="https://selar.com/showlove/omatazmedia" target="_blank" rel="noopener">Buy us a coffee</a>
+                &nbsp;— it keeps the project alive!
+            </div>
+        </div>
+    </div>
+
+    <!-- Active mirror canvas -->
+    <div id="mirror-container" class="mirror-container hidden">
+        <canvas id="mirror-canvas"></canvas>
+
+        <!-- Floating HUD overlay -->
+        <div id="overlay" class="overlay-panel hidden">
+            <div class="overlay-header">
+                <span class="status-dot connected"></span>
+                <span class="host-ip">Streaming Active</span>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-value" id="stat-fps">0</div>
+                    <div class="stat-label">FPS</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="stat-latency">0 ms</div>
+                    <div class="stat-label">Latency</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="stat-bitrate">0.0</div>
+                    <div class="stat-label">Mbps</div>
+                </div>
+            </div>
+            <div class="overlay-actions">
+                <button id="btn-fullscreen" class="action-btn">📺 Toggle Fullscreen</button>
+                <button id="btn-stats"      class="action-btn">📊 Hide Stats</button>
+            </div>
+            <div class="overlay-brand">
+                <a href="https://www.omatazmedia.com.ng" target="_blank" rel="noopener">Omataz Media</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reconnect overlay -->
+    <div id="reconnect-screen" class="reconnect-container hidden">
+        <div class="reconnect-card">
+            <h2>Connection Lost</h2>
+            <p>The streaming session ended or the connection was interrupted.</p>
+            <div class="spinner"></div>
+            <p class="reconnect-attempt">Reconnecting in a few seconds...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

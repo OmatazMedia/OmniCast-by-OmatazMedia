@@ -1,0 +1,3 @@
+-keep class ng.omatazmedia.omnicast.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**

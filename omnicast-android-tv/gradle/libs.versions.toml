@@ -1,0 +1,19 @@
+[versions]
+agp             = "8.4.0"
+kotlin          = "1.9.23"
+coreKtx         = "1.13.1"
+leanback        = "1.0.0"
+okhttp          = "4.12.0"
+coroutines      = "1.8.0"
+lifecycle       = "2.8.0"
+
+[libraries]
+androidx-core-ktx          = { group = "androidx.core",      name = "core-ktx",              version.ref = "coreKtx"    }
+androidx-leanback          = { group = "androidx.leanback",  name = "leanback",              version.ref = "leanback"   }
+okhttp                     = { group = "com.squareup.okhttp3",name = "okhttp",                version.ref = "okhttp"     }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+lifecycle-runtime-ktx      = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycle"  }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp"    }
+kotlin-android      = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }

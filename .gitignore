@@ -1,0 +1,32 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# PyInstaller build artifacts
+build/
+dist/OmniCast Versions/
+dist/OmniCast_v1.1.0_fixed.exe
+
+# Keep release assets
+!dist/OmniCast_v1.2.0.exe
+
+# Android build artifacts
+omnicast-android-tv/.gradle/
+omnicast-android-tv/app/build/intermediates/
+omnicast-android-tv/app/build/tmp/
+omnicast-android-tv/app/build/generated/
+omnicast-android-tv/local.properties
+omnicast-android-tv/.idea/
+
+# Keep the APK
+!omnicast-android-tv/app/build/outputs/apk/
+
+# Misc
+*.stackdump
+firebase-debug.log
+.env
+*.log
